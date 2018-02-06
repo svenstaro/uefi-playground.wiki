@@ -1,0 +1,5 @@
+Resources:
+
+- https://wiki.osdev.org/UEFI
+- https://wiki.osdev.org/UEFI_Bare_Bones
+- https://github.com/eruffaldi/uefiboot/blob/master/src/hello.cpp
